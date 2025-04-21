@@ -5,6 +5,7 @@
 
 1. Подключить в качестве зависимости `StylesSaluteTheme.xcframework` 
 2. Подключить в качестве зависимости `SDDSThemeCore.xcframework`
+3. Подключить в качестве зависимости `SDDComponents.xcframework`
 
 И после этого должны появиться токены:
 
